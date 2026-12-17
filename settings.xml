@@ -1,1 +1,0 @@
-<settings><proxies><proxy><id>p</id><active>true</active><protocol>https</protocol><host>127.0.0.1</host><port>45895</port></proxy><proxy><id>p2</id><active>true</active><protocol>http</protocol><host>127.0.0.1</host><port>45895</port></proxy></proxies></settings>
