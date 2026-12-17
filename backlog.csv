@@ -1,0 +1,14 @@
+ID,Title,User story,MoSCoW,Points,Target sprint
+US1,Register and log in,"As a patient, I want to register and log in so that I can book appointments securely.",Must,5,1
+US2,Manage doctors and departments,"As an admin, I want to manage doctors and departments so that patients can find them.",Must,3,1
+US3,Set weekly availability,"As a doctor, I want to set my weekly availability so that patients see only real slots.",Must,5,1
+US4,Search doctors,"As a patient, I want to search doctors by specialty and availability so that I find the right one quickly.",Must,3,2
+US5,Book an appointment,"As a patient, I want to book an available slot so that my visit is confirmed.",Must,8,2
+US6,Reschedule or cancel,"As a patient, I want to reschedule or cancel an appointment so that plans can change.",Should,5,2
+US7,View today's appointments,"As a doctor, I want to view today's appointments so that I can prepare.",Must,3,2
+US8,Consultation notes and prescription,"As a doctor, I want to add consultation notes and a prescription so that the visit is recorded.",Must,5,3
+US9,Visit history,"As a patient, I want to view my visit history and prescriptions so that I have my records in one place.",Should,3,3
+US10,Follow-up reminders,"As a doctor, I want to schedule a follow-up that reminds the patient so that care is not missed.",Should,5,3
+US11,Usage report,"As an admin, I want a usage report of appointments per doctor so that I can plan capacity.",Should,3,3
+US12,Doctor leave days,"As a doctor, I want to mark leave days so that no one books them.",Could,3,Backlog
+US13,Upload report to visit,"As a patient, I want to upload a report to a visit so that the doctor can see it.",Could,5,Backlog

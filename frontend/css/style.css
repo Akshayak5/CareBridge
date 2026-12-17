@@ -1,0 +1,6 @@
+:root { --brand: #0b6e4f; --text: #1c2b33; --bg: #f6f9f8; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: var(--text); background: var(--bg); }
+.site-header { background: var(--brand); color: #fff; padding: 1.5rem 1rem; }
+.site-header h1 { margin: 0 0 .25rem; }
+main { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
