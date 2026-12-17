@@ -34,7 +34,4 @@ docker compose up --build
 - Scrum in one-week sprints; roles rotate each sprint.
 
 ## Team
-| Member | Roll no. | Role (Sprint 1) |
-| --- | --- | --- |
-| Member 1 | | Product Owner |
-| Member 2 | | Scrum Master / Dev Lead |
+Akshaya K 26MCAA05
